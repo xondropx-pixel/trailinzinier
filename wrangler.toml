@@ -5,4 +5,4 @@ compatibility_date = "2026-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "trailinzinier-db"
-database_id = "REPLACE_WITH_YOUR_D1_ID"
+database_id = "6adcbb22-712f-49c5-9a7b-cb682d5d3848"
